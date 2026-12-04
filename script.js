@@ -4,7 +4,7 @@ const updateElement = document.getElementById("last-updated");
 const formatDate = (date) => {
   return new Date(date).toLocaleDateString("en-SG", {
     timeZone: "Asia/Singapore",
-    day: "numeric",
+    day: "2-digit",
     month: "long",
     year: "numeric"
   });
@@ -35,11 +35,11 @@ async function fetchDate () {
     console.log("Failed to fetch Github dates:", error);
 
     if(createElement) {
-      createElement.textContent = "Temporary Unavailable"
+      createElement.textContent = "Temporarily Unavailable";
     }
 
     if (updateElement) {
-      updateElement.textContent = "Temporary Unavailable";
+      updateElement.textContent = "Temporarily Unavailable";
     }
   }
 }
