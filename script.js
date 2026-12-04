@@ -34,7 +34,7 @@ async function fetchDate () {
   catch (error) {
     console.log("Failed to fetch Github dates:", error);
 
-    if(createElement) {
+    if (createElement) {
       createElement.textContent = "Temporarily Unavailable";
     }
 
